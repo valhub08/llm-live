@@ -1,0 +1,13 @@
+.env
+*.pyc
+__pycache__/
+*.wav
+*.mp3
+*.m4a
+results/
+logs/
+*.csv
+venv/
+.venv/
+*.log
+.DS_Store
